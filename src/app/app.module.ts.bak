@@ -1,0 +1,188 @@
+import { NgModule } from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+
+import { AppRoutingModule } from './app-routing.module';
+import { AppComponent } from './app.component';
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
+
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { HeaderComponent } from './components/commom/header/header.component';
+import { MatButtonModule } from '@angular/material/button';
+import { MatMenuModule } from '@angular/material/menu';
+import { MatIconModule } from '@angular/material/icon';
+import { FooterComponent } from './components/commom/footer/footer.component';
+import { SubHeaderComponent } from './components/commom/sub-header/sub-header.component';
+import { HomeComponent } from './components/pages/home/home.component';
+import { WhyusComponent } from './components/pages/whyus/whyus.component';
+import { ServicesComponent } from './components/pages/services/services.component';
+import { IbpComponent } from './components/pages/ibp/ibp.component';
+import { EventsComponent } from './components/pages/events/events.component';
+import { LiacComponent } from './components/pages/liac/liac.component';
+import { JobfairComponent } from './components/pages/jobfair/jobfair.component';
+import { DigitalMarketingComponent } from './components/pages/courses/pages/digital-marketing/digital-marketing.component';
+import { SectionBlueComponent } from './components/pages/courses/common/section-blue/section-blue.component';
+import { CourseDetailsComponent } from './components/pages/courses/common/course-details/course-details.component';
+import { RoadmapComponent } from './components/pages/courses/common/roadmap/roadmap.component';
+import { LearnersComponent } from './components/pages/courses/common/learners/learners.component';
+import { ContactComponent } from './components/pages/courses/common/contact/contact.component';
+import { EbookComponent } from './components/pages/courses/common/ebook/ebook.component';
+import { ArtsComponent } from './components/pages/courses/pages/arts/arts.component';
+import { CourseIntroComponent } from './components/pages/courses/common/course-intro/course-intro.component';
+import { BusinessAdministrationComponent } from './components/pages/courses/pages/business-administration/business-administration.component';
+import { CommerceComponent } from './components/pages/courses/pages/commerce/commerce.component';
+import { FinanceComponent } from './components/pages/courses/pages/finance/finance.component';
+import { HumanResourcesComponent } from './components/pages/courses/pages/human-resources/human-resources.component';
+import { OperationsComponent } from './components/pages/courses/pages/operations/operations.component';
+import { LsdbCoursesComponent } from './components/pages/courses/pages/lsdb-courses/lsdb-courses.component';
+
+import { RouterModule, Routes } from '@angular/router';
+import { ContactusComponent } from './components/pages/contactus/contactus.component';
+
+import {CdkAccordionModule} from '@angular/cdk/accordion';
+import { CourseSliderComponent } from './components/commom/course-slider/course-slider.component';
+
+import { SlickCarouselModule } from 'ngx-slick-carousel';
+import { TestimonialsComponent } from './components/pages/courses/common/testimonials/testimonials.component';
+import { EventRegistrationComponent } from './components/forms/event-registration/event-registration.component';
+import { StudentRegistrationFormComponent } from './components/forms/go-digital-scholarship/student-registration/student-registration-form/student-registration-form.component';
+import { ArtsRegistrationFormComponent } from './components/pages/courses/forms/arts-registration-form/arts-registration-form.component';
+import { DigitalMarketingRegistrationFormComponent } from './components/pages/courses/forms/digital-marketing-registration-form/digital-marketing-registration-form.component';
+import { CommerceRegistrationFormComponent } from './components/pages/courses/forms/commerce-registration-form/commerce-registration-form.component';
+import { CourseFormBannerComponent } from './components/pages/courses/common/course-form-banner/course-form-banner.component';
+import { BaRegistrationFormComponent } from './components/pages/courses/forms/ba-registration-form/ba-registration-form.component';
+import { FinanceRegistrationFormComponent } from './components/pages/courses/forms/finance-registration-form/finance-registration-form.component';
+import { HrRegistrationFormComponent } from './components/pages/courses/forms/hr-registration-form/hr-registration-form.component';
+import { OperationsRegistrationFormComponent } from './components/pages/courses/forms/operations-registration-form/operations-registration-form.component';
+import { ExpressYourInterestComponent } from './components/pages/courses/forms/express-your-interest/express-your-interest.component';
+import { ScholarshipProgramComponent } from './components/pages/scholarship/scholarship-program/scholarship-program.component';
+import { ScholarshipProgramCollegeRegistrationComponent } from './components/pages/scholarship/scholarship-program-college-registration/scholarship-program-college-registration.component';
+import { ScholarshipProgramCollegeFacultyRegistrationComponent } from './components/pages/scholarship/scholarship-program-college-faculty-registration/scholarship-program-college-faculty-registration.component';
+import { ScholarshipProgramStudentRegistrationComponent } from './components/pages/scholarship/scholarship-program-student-registration/scholarship-program-student-registration.component';
+import { LmsLoginComponent } from './components/forms/lms-login/lms-login.component';
+import { HttpClientModule } from '@angular/common/http';
+import { SubmissionsService } from './components/services/submissions.service';
+import { GetSetValuesService } from './components/services/get-set-values.service';
+import { HashLocationStrategy, LocationStrategy  } from '@angular/common';
+import { CoursePaymentComponent } from './components/pages/courses/forms/course-payment/course-payment.component';
+import { CourseRegistrationSuccessComponent } from './components/pages/courses/pages/course-registration-success/course-registration-success.component';
+import { GpisComponent } from './components/pages/gpis/gpis.component';
+import { DmCoursesComponent } from './components/pages/courses/common/dm-courses/dm-courses.component';
+
+// ROUTING CODE
+// THE PATH IS THE URL
+// THE COMPONENT WILL BE THE COMPONENT THAT WILL BE ACCESSED USING THE PATH/URL
+const appRoutes: Routes = [
+  { path: '', component: HomeComponent },
+  { path: 'whyus', component: WhyusComponent },
+  { path: 'whyus', component: WhyusComponent },
+  { path: 'services', component: ServicesComponent },
+  { path: 'courses', component: LsdbCoursesComponent },
+  { path: 'liac', component: LiacComponent },
+  { path: 'jobfair', component: JobfairComponent },
+  { path: 'arts', component: ArtsComponent },
+  { path: 'business_administration', component: BusinessAdministrationComponent },
+  { path: 'commerce', component: CommerceComponent },
+  { path: 'finance', component: FinanceComponent },
+  { path: 'human_resources', component: HumanResourcesComponent },
+  { path: 'operations', component: OperationsComponent },
+  { path: 'digital_marketing', component: DigitalMarketingComponent },
+  { path: 'contact', component: ContactusComponent },
+  { path: 'event_registration', component: EventRegistrationComponent },
+  { path: 'gdsp', component: StudentRegistrationFormComponent },
+  { path: 'arts-course-registration', component: ArtsRegistrationFormComponent },
+  { path: 'commerce-course-registration', component: CommerceRegistrationFormComponent },
+  { path: 'digital_marketing_course_registration', component: DigitalMarketingRegistrationFormComponent },
+  { path: 'business_administration_course_registration', component: BaRegistrationFormComponent },
+  { path: 'finance-course-registration', component: FinanceRegistrationFormComponent },
+  { path: 'hr-course-registration', component: HrRegistrationFormComponent },
+  { path: 'operations-course-registration', component: OperationsRegistrationFormComponent },
+  { path: 'express-your-interest', component: ExpressYourInterestComponent },
+  { path: 'go-digital-scholarship-program', component: ScholarshipProgramComponent },
+  { path: 'go-digital-scholarship-program-college-registration', component: ScholarshipProgramCollegeRegistrationComponent },
+  { path: 'go-digital-scholarship-program-college-faculty-registration', component: ScholarshipProgramCollegeFacultyRegistrationComponent },
+  { path: 'go-digital-scholarship-program-student-registration', component: ScholarshipProgramStudentRegistrationComponent },
+  { path: 'lms-login', component: LmsLoginComponent },
+  { path: 'course-payment/:tokenID', component: CoursePaymentComponent },
+  { path: 'course-registration-success/:tokenID', component: CourseRegistrationSuccessComponent },
+  { path: 'gpis', component: GpisComponent }
+];
+// END OF ROUTING CODE
+
+@NgModule({
+  declarations: [
+    AppComponent,
+    HeaderComponent,
+    FooterComponent,
+    SubHeaderComponent,
+    HomeComponent,
+    WhyusComponent,
+    ServicesComponent,
+    IbpComponent,
+    EventsComponent,
+    LiacComponent,
+    JobfairComponent,
+    DigitalMarketingComponent,
+    SectionBlueComponent,
+    CourseDetailsComponent,
+    RoadmapComponent,
+    LearnersComponent,
+    ContactComponent,
+    EbookComponent,
+    ArtsComponent,
+    CourseIntroComponent,
+    BusinessAdministrationComponent,
+    CommerceComponent,
+    FinanceComponent,
+    HumanResourcesComponent,
+    OperationsComponent,
+    LsdbCoursesComponent,
+    ContactusComponent,
+    CourseSliderComponent,
+    TestimonialsComponent,
+    EventRegistrationComponent,
+    StudentRegistrationFormComponent,
+    ArtsRegistrationFormComponent,
+    DigitalMarketingRegistrationFormComponent,
+    CommerceRegistrationFormComponent,
+    CourseFormBannerComponent,
+    BaRegistrationFormComponent,
+    FinanceRegistrationFormComponent,
+    HrRegistrationFormComponent,
+    OperationsRegistrationFormComponent,
+    ExpressYourInterestComponent,
+    ScholarshipProgramComponent,
+    ScholarshipProgramCollegeRegistrationComponent,
+    ScholarshipProgramCollegeFacultyRegistrationComponent,
+    ScholarshipProgramStudentRegistrationComponent,
+    LmsLoginComponent,
+    CoursePaymentComponent,
+    CourseRegistrationSuccessComponent,
+    GpisComponent,
+    DmCoursesComponent
+  ],
+  imports: [
+    BrowserModule,
+    // ADDED APP ROUTING MODULE FOR THE NAVIGATION
+    AppRoutingModule,
+    BrowserAnimationsModule,
+    NgbModule,
+    // ADDED THE IMPORT CODE TO IMPORT THE FORMS MODULE
+    FormsModule,
+    MatButtonModule,
+    MatMenuModule,
+    MatIconModule,
+    CdkAccordionModule,
+    SlickCarouselModule,
+    ReactiveFormsModule,
+    HttpClientModule,
+    RouterModule.forRoot(appRoutes, { useHash: false })
+  ],
+  providers: [AppComponent, 
+    SubmissionsService, 
+    GetSetValuesService,
+    {provide : LocationStrategy , useClass: HashLocationStrategy}
+  ],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }

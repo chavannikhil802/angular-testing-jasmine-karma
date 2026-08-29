@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /assets/
+Disallow: /pdf/
+Disallow: /php/
+Disallow: /php/courses/
+Disallow: /php/db/
+Disallow: /php/PHPMailer/
+Disallow: /php/uploads/
+Sitemap: https://www.lsdb.co.uk/sitemap.xml
