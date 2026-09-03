@@ -6,10 +6,10 @@ import { Injectable } from '@angular/core';
 export class SharedService {
 
   constructor() {
-    console.log("SharedService constructor");
+    // console.log("SharedService constructor");
   }
 
   mySharedFunction() {
-    console.log("In mySharedFunction()");
+    // console.log("In mySharedFunction()");
   }
 }
